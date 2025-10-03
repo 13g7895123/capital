@@ -1,0 +1,13 @@
+# 群益 API 專案相依套件
+
+# COM 元件操作
+comtypes>=1.2.0
+
+# 設定檔處理
+PyYAML>=6.0
+
+# 環境變數處理
+python-dotenv>=1.0.0
+
+# 日誌與工具
+colorlog>=6.7.0

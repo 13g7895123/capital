@@ -1,0 +1,18 @@
+# 群益 API 設定檔
+
+# API 設定
+api:
+  dll_path: "SKCOM.dll"
+  # 連線環境: 0=正式環境, 1=正式環境SGX, 2=測試環境, 3=測試環境SGX
+  environment: 2
+
+# 登入設定（請勿將真實帳密寫入此檔案）
+login:
+  user_id: ""
+  password: ""
+
+# 日誌設定
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/capital.log"
